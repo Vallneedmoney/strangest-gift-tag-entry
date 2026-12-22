@@ -1,5 +1,5 @@
 """Write one fictional Christmas gift tag to /output/entry.txt."""
-# A divorce settlement, delivered one nativity figure at a time.
+# A divorce settlement, delivered one nativity figure at a time: the donkey.
 import os
 
 TAG = (
